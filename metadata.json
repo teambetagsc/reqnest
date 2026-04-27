@@ -1,0 +1,12 @@
+{
+  "name": "ResqNet",
+  "description": "AI-Powered Community-Driven Rapid Crisis Response Network providing real-time emergency assistance and volunteer coordination.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "Real-time tracking",
+    "Emergency SOS",
+    "Volunteer management"
+  ]
+}
